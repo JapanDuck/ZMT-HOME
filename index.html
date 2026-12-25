@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>邹梦婷 - Personal Homepage</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f7fa;
+    color: #1f2933;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    line-height: 1.7;
+  }
+  .card {
+    background: #ffffff;
+    max-width: 640px;
+    width: 100%;
+    border-radius: 14px;
+    padding: 48px 44px;
+    box-shadow: 0 6px 28px rgba(15, 23, 42, 0.08);
+    border-top: 4px solid #1f4e79;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #102a43;
+    letter-spacing: 0.5px;
+  }
+  .subtitle {
+    margin-top: 6px;
+    font-size: 15px;
+    color: #627d98;
+  }
+  .divider {
+    height: 1px;
+    background: #e4e7eb;
+    margin: 26px 0;
+  }
+  .section-title {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #829ab1;
+    margin-bottom: 12px;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    row-gap: 12px;
+    column-gap: 16px;
+    font-size: 16px;
+  }
+  dt { color: #627d98; }
+  dd { color: #243b53; word-break: break-all; }
+  a { color: #1f4e79; text-decoration: none; border-bottom: 1px solid #bcccdc; }
+  a:hover { border-bottom-color: #1f4e79; }
+  footer {
+    margin-top: 34px;
+    font-size: 13px;
+    color: #9fb3c8;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>邹梦婷</h1>
+    <p class="subtitle">Mengting Zou · Personal Homepage</p>
+
+    <div class="divider"></div>
+
+    <div class="section-title">Contact</div>
+    <dl>
+      <dt>Name</dt>
+      <dd>邹梦婷 (Mengting Zou)</dd>
+      <dt>Affiliation</dt>
+      <dd>Nanchang University</dd>
+      <dt>Email</dt>
+      <dd><a href="mailto:13767516521z@gmail.com">13767516521z@gmail.com</a></dd>
+    </dl>
+
+    <footer>© <span id="year"></span> 邹梦婷. All rights reserved.</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
